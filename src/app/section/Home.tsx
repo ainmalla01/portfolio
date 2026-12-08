@@ -7,7 +7,7 @@ export default function Home() {
     <main className="relative w-full">
       {/* Section 1 */}
       <section className="h-screen flex items-center justify-center bg-blue-500">
-        <h1 className="text-white text-5xl font-bold">Section 1</h1>
+        <h1 className="text-white text-5xl font-share-tech font-bold">Section 1</h1>
       </section>
 
       {/* Overlay Section */}
@@ -18,7 +18,7 @@ export default function Home() {
           whileInView={{ opacity: 1 }}
           transition={{ duration: 1 }}
         >
-          <h1 className="text-white text-5xl font-bold">Overlay Section</h1>
+          <h1 className="text-white text-5xl font-bold font-share-tech">Overlay Section</h1>
         </motion.div>
       </section>
 

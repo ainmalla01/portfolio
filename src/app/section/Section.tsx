@@ -44,18 +44,17 @@ const Dashboard = () => {
   }, []);
 
   return (
-   <section className="min-h-screen bg-black text-white overflow-hidden relative flex items-center justify-center px-6">
-
+   <section className="min-h-screen bg-black text-white overflow-hidden relative flex  justify-center ">
   {/* background glow */}
   <div className="absolute top-[-200px] right-[-100px] w-[500px] h-[500px] bg-yellow-500/10 blur-[140px] rounded-full"></div>
   <div className="absolute bottom-[-200px] left-[-100px] w-[400px] h-[400px] bg-white/10 blur-[120px] rounded-full"></div>
 
   {/* content */}
-  <div className="z-10 flex flex-col items-center">
+  <div className="z-10 flex flex-col items-center  py-4">
 
     {/* status */}
     <div className="mb-10 border border-yellow-500/30 bg-zinc-900/80 backdrop-blur-md px-6 py-3 rounded-full">
-      <h1 className="text-sm tracking-[3px] text-yellow-400 font-medium">
+      <h1 className="text-sm tracking-[3px] font-share-tech text-yellow-400 font-medium">
         ● SYSTEM STATUS : ONLINE
       </h1>
     </div>
@@ -92,11 +91,11 @@ const Dashboard = () => {
     {/* description */}
     <div className="mt-8 text-center max-w-[700px]">
 
-      <p className="text-zinc-300 text-[18px] md:text-[22px]">
+      <p className="text-zinc-300 font-share-tech text-[18px] md:text-[22px]">
         I build digital projects that refuse to be boring
       </p>
 
-      <p className="mt-4 text-yellow-400 text-[16px] md:text-[18px] tracking-wide">
+      <p className="mt-4 text-yellow-400  font-share-tech text-[16px] md:text-[18px] tracking-wide">
         Java + Next.js + Python + PHP + Node.js
       </p>
 
