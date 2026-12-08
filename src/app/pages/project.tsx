@@ -31,7 +31,7 @@ const Project = () => {
   return (
    <section
   id="projects"
-  className="relative min-h-screen bg-black py-20 px-6 overflow-hidden"
+  className="relative min-h-screen bg-black py-20 px-6 overflow-hidden gap-2"
 >
   {/* glow */}
   <div className="absolute top-[-100px] right-[-100px] h-[250px] w-[250px] bg-yellow-400/10 blur-3xl rounded-full"></div>
@@ -171,6 +171,9 @@ const Project = () => {
       </div>
 
     </div>
+  </div>
+  <div className=" flex view_all_opt w-full justify-center my-4">
+    <button type="button" className="hover:text-red-600 text-[18px]">View All</button>
   </div>
 </section>
   );

@@ -1,6 +1,7 @@
 "use client";
 import Image from "next/image";
 import AboutmeImg from "../images/aboutmeImg.png";
+import mypic from "@/app/images/my_photo1.png"
 import gsap from 'gsap';
 import React, { useEffect } from "react";
 import { ScrollTrigger } from "gsap/all";
@@ -58,6 +59,14 @@ const AboutMe = () => {
     grid grid-cols-1 lg:grid-cols-2
     "
   >
+     <p className="text-yellow-400 tracking-[4px] uppercase text-sm mb-5">
+        // About Me
+      </p>
+
+      {/* title */}
+      <h1 className="text-5xl md:text-7xl font-black leading-none mb-8">
+        WHO AM <span className="text-yellow-400">I?</span>
+      </h1>
     {/* left image side */}
     <div className="relative flex items-center justify-center border-b lg:border-b-0 lg:border-r border-zinc-800 p-10">
       
@@ -70,7 +79,7 @@ const AboutMe = () => {
 
         {/* image */}
         <img
-          src="/images/aboutmeImg.png"
+          src={mypic.src}
           alt="about me"
           className="
           h-[420px]
@@ -89,14 +98,7 @@ const AboutMe = () => {
     <div className="flex flex-col justify-center p-8 md:p-14 text-white">
       
       {/* small heading */}
-      <p className="text-yellow-400 tracking-[4px] uppercase text-sm mb-5">
-        // About Me
-      </p>
-
-      {/* title */}
-      <h1 className="text-5xl md:text-7xl font-black leading-none mb-8">
-        WHO AM <span className="text-yellow-400">I?</span>
-      </h1>
+     
 
       {/* paragraph */}
       <p className="text-zinc-300 text-lg leading-[34px]">

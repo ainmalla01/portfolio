@@ -6,6 +6,7 @@ const Footer = () => {
   return (
    <footer
   className="
+  font-share-tech
   relative
   bg-black
   border-t
@@ -48,55 +49,15 @@ const Footer = () => {
 
       </div>
 
-      {/* navigation */}
-      <div>
-
-        <h1 className="text-white text-xl font-bold mb-6">
-          Navigation
-        </h1>
-
-        <div className="flex flex-col gap-4">
-
-          <a
-            href="#home"
-            className="text-zinc-400 hover:text-yellow-400 duration-300"
-          >
-            Home
-          </a>
-
-          <a
-            href="#aboutme"
-            className="text-zinc-400 hover:text-yellow-400 duration-300"
-          >
-            About
-          </a>
-
-          <a
-            href="#projects"
-            className="text-zinc-400 hover:text-yellow-400 duration-300"
-          >
-            Projects
-          </a>
-
-          <a
-            href="#contact"
-            className="text-zinc-400 hover:text-yellow-400 duration-300"
-          >
-            Contact
-          </a>
-
-        </div>
-
-      </div>
 
       {/* socials */}
       <div>
 
-        <h1 className="text-white text-xl font-bold mb-6">
+        <h1 className="text-white font-share-tech text-xl font-bold mb-6">
           Connect
         </h1>
 
-        <div className="flex flex-col gap-4">
+        <div className="flex flex-col font-share-tech gap-4 sm:flex-row">
 
           <a
             href="https://github.com/ainmalla01"
@@ -108,21 +69,21 @@ const Footer = () => {
 
           <a
             href="#"
-            className="text-zinc-400 hover:text-yellow-400 duration-300"
+            className="text-zinc-400 font-share-tech hover:text-yellow-400 duration-300"
           >
-            LinkedIn
+           <FaLinkedinIn/>
           </a>
 
           <a
             href="#"
-            className="text-zinc-400 hover:text-yellow-400 duration-300"
+            className="text-zinc-400  font-share-tech hover:text-yellow-400 duration-300"
           >
-            Instagram
+            <FaFacebookF/>
           </a>
 
           <a
             href="mailto:yourmail@gmail.com"
-            className="text-zinc-400 hover:text-yellow-400 duration-300"
+            className="text-zinc-400 font-share-tech hover:text-yellow-400 duration-300"
           >
             Email
           </a>
@@ -136,9 +97,9 @@ const Footer = () => {
     <div className="h-[1px] w-full bg-zinc-800 my-12"></div>
 
     {/* bottom */}
-    <div className="flex flex-col md:flex-row items-center justify-between gap-5">
+    <div className="flex flex-col font-share-tech md:flex-row items-center justify-between gap-5">
 
-      <p className="text-zinc-500 text-sm">
+      <p className=" font-share-tech text-zinc-500 text-sm">
         © 2026 Ain B. Malla. All rights reserved.
       </p>
 
@@ -146,7 +107,7 @@ const Footer = () => {
 
         <div className="h-2 w-2 rounded-full bg-green-500 animate-pulse"></div>
 
-        <p className="text-zinc-500 text-sm tracking-[3px] uppercase">
+        <p className="text-zinc-500 font-share-tech text-sm tracking-[3px] uppercase">
           System Online
         </p>
 

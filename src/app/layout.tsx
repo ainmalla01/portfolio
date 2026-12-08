@@ -1,14 +1,20 @@
 import type { Metadata } from "next";
-import { Geist, Geist_Mono } from "next/font/google";
+import { Geist, Geist_Mono,Share_Tech_Mono } from "next/font/google";
 import "./globals.css";
 import Header from "./section/header";
 import Footer from "./section/footer";
 import Home from "./section/Home";
 
 
-
 const geistSans = Geist({
   variable: "--font-geist-sans",
+  subsets: ["latin"],
+});
+
+
+const share_tech = Share_Tech_Mono({
+  weight: "400",
+  variable: "--font-share-tech-mono",
   subsets: ["latin"],
 });
 
@@ -23,9 +29,6 @@ export const metadata: Metadata = {
   description: "Web developer from Nepal",
 };
 
-// What it does: Sets the default page title and description for SEO and browser tabs.
-
-// For a new project: You should change it to match your project’s name and description. For example:
 
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
@@ -33,7 +36,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
     <html lang="en">
       <body>
         <Header />
-   {children}
+     {children}
   
        
         <Footer/>
